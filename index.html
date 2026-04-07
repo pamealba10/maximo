@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divide y Vencerás | Máximo en un arreglo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1> Encontrar el Máximo</h1>
+        <p class="subtitle">Usando el enfoque <strong>Divide and Conquer</strong></p>
+
+        <div class="card">
+            <h2> Arreglo de ejemplo</h2>
+            <div class="array-display" id="arrayDisplay">[3, 8, 2, 10, 5, 7]</div>
+
+            <button id="calcularBtn"> Calcular el Máximo</button>
+
+            <div class="result-area" id="resultArea">
+                <p class="result-label">Número máximo encontrado:</p>
+                <div class="result-value" id="maxValue">—</div>
+            </div>
+        </div>
+
+        <div class="explanation">
+            <h3> ¿Cómo funciona?</h3>
+            <ol>
+                <li><strong>Dividir</strong>: El arreglo se parte en dos mitades.</li>
+                <li><strong>Conquistar</strong>: Se llama recursivamente a la función para encontrar el máximo en cada mitad.</li>
+                <li><strong>Combinar</strong>: Se comparan los máximos de ambas mitades y se devuelve el mayor.</li>
+                <li><strong>Caso base</strong>: Cuando el arreglo tiene un solo elemento, ese elemento es el máximo.</li>
+            </ol>
+            <p> Esto es una aplicación clásica del paradigma <strong>Divide and Conquer</strong>.</p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
